@@ -24,7 +24,15 @@
         <a href="leadership-team.html"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3"/><path d="M4 20c0-3 2.5-5 5-5s5 2 5 5"/><circle cx="17" cy="9" r="2.3"/><path d="M15 20c.2-2.3 1.8-4 3.5-4"/></svg><span data-i18n="t0103">Leadership Team</span></a>
         </div>
       </div>
-      <a href="services.html" class="active"><span data-i18n="t0004">Services</span></a>
+      <div class="nav-item">
+        <a href="services.html" class="active"><span data-i18n="t0004">Services</span></a>
+        <div class="nav-dropdown">
+        <a href="services.html#mechanical"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 13a7.6 7.6 0 0 0 .1-2l2-1.5-2-3.4-2.4.6a7.7 7.7 0 0 0-1.7-1l-.4-2.4h-4l-.4 2.4a7.7 7.7 0 0 0-1.7 1l-2.4-.6-2 3.4 2 1.5a7.6 7.6 0 0 0 0 2l-2 1.5 2 3.4 2.4-.6a7.7 7.7 0 0 0 1.7 1l.4 2.4h4l.4-2.4a7.7 7.7 0 0 0 1.7-1l2.4.6 2-3.4-2-1.5Z"/></svg><span data-i18n="t0036">Mechanical</span></a>
+        <a href="services.html#electrical"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 4 14h6l-1 8 9-12h-6l1-8Z"/></svg><span data-i18n="t0039">Electrical</span></a>
+        <a href="services.html#plumbing"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11Z"/></svg><span data-i18n="t0042">Plumbing</span></a>
+        <a href="services.html#firefighting"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2c1 3-3 4-3 8a3 3 0 0 0 6 0c1 1 2 2.5 2 4.5A5 5 0 0 1 7 14.5C7 9 12 7 12 2Z"/></svg><span data-i18n="t0045">Firefighting</span></a>
+        </div>
+      </div>
       <a href="projects.html"><span data-i18n="t0005">Projects</span></a>
       <a href="careers.html"><span data-i18n="t0006">Careers</span></a>
       <a href="contact.html"><span data-i18n="t0007">Contact</span></a>
@@ -85,7 +93,7 @@
        <img src="images/services/mechanical.jpg" alt="Mechanical MEP works">
      (see data-photo-slot for which category each one is)
      ============================================================ -->
-<section class="svc-split" data-reveal>
+<section class="svc-split" data-reveal id="mechanical">
   <div class="svc-split-media is-placeholder" data-photo-slot="mechanical">
     <div class="svc-tilt">
       <img src="images/services/mechanical.jpg" alt="Mechanical MEP works — 3D render" onerror="this.style.display='none'">
@@ -112,7 +120,7 @@
   </div>
 </section>
 
-<section class="svc-split reverse" data-reveal>
+<section class="svc-split reverse" data-reveal id="electrical">
   <div class="svc-split-media is-placeholder" data-photo-slot="electrical">
     <div class="svc-tilt">
       <img src="images/services/electrical.jpg" alt="Electrical systems — 3D render" onerror="this.style.display='none'">
@@ -139,7 +147,7 @@
   </div>
 </section>
 
-<section class="svc-split" data-reveal>
+<section class="svc-split" data-reveal id="plumbing">
   <div class="svc-split-media is-placeholder" data-photo-slot="plumbing">
     <div class="svc-tilt">
       <img src="images/services/plumbing.jpg" alt="Plumbing systems — 3D render" onerror="this.style.display='none'">
@@ -161,7 +169,7 @@
   </div>
 </section>
 
-<section class="svc-split reverse" data-reveal>
+<section class="svc-split reverse" data-reveal id="firefighting">
   <div class="svc-split-media is-placeholder" data-photo-slot="fire">
     <div class="svc-tilt">
       <img src="images/services/fire.jpg" alt="Firefighting systems — 3D render" onerror="this.style.display='none'">

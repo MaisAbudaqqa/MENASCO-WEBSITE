@@ -633,7 +633,7 @@ footer{background:var(--navy-950);color:var(--steel-300);padding-top:76px;}
 .job-snapshot .btn{width:100%;justify-content:center;margin-top:6px;}
 
 /* ---------------------------- Services — image showcase (side-by-side split) ---------------------------- */
-.svc-split{display:grid;grid-template-columns:1fr 1fr;min-height:480px;}
+.svc-split{display:grid;grid-template-columns:1fr 1fr;min-height:480px;scroll-margin-top:84px;}
 .svc-split.reverse .svc-split-media{order:2;}
 .svc-split.reverse .svc-split-content{order:1;}
 @media (max-width:860px){
