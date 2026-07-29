@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CSR — MENASCO</title>
+<meta name="description" content="MENASCO's corporate social responsibility initiatives — community wellbeing, blood donation drives and partnerships across our project sites.">
+<link rel="icon" href="https://menascouae.com/wp-content/uploads/2025/10/Menasco-Favicon.png">
+<link rel="stylesheet" href="css/styles.css">
+<style>
+  .csr-feature{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center;}
+  .csr-feature.reverse .csr-copy{order:2;}
+  .csr-feature.reverse .csr-photos{order:1;}
+  .csr-photos{display:grid;grid-template-columns:1fr 1fr;gap:10px;}
+  .csr-photos .ph-lg{grid-column:1/-1;aspect-ratio:16/10;}
+  .csr-photos .ph{aspect-ratio:1/1;overflow:hidden;background:var(--paper-100);}
+  .csr-photos .ph img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s ease;}
+  .csr-photos .ph:hover img{transform:scale(1.05);}
+  .csr-copy .cap{font-family:var(--font-mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--gold-600);margin-bottom:16px;}
+  .on-dark .csr-copy .cap{color:var(--gold-300);}
+  .csr-copy h2{font-size:clamp(26px,3vw,38px);margin-bottom:20px;line-height:1.08;}
+  .csr-copy p{font-size:15px;line-height:1.8;color:var(--ink-700);}
+  .on-dark .csr-copy p{color:var(--steel-300);}
+  .csr-copy p + p{margin-top:14px;}
+  @media (max-width:860px){
+    .csr-feature{grid-template-columns:1fr;gap:28px;}
+    .csr-feature.reverse .csr-copy{order:1;}
+    .csr-feature.reverse .csr-photos{order:2;}
+  }
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap bar">
+    <a href="index.html" class="logo"><img src="images/menasco-logo-header-white.png" alt="MENASCO"></a>
+    <nav>
+      <a href="index.html"><span data-i18n="t0001">Home</span></a>
+      <div class="nav-item">
+        <a href="about.html"><span data-i18n="t0002">About</span></a>
+        <div class="nav-dropdown">
+        <a href="about.html#qhse"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6l7-3z"/><path d="M9 12l2 2 4-4"/></svg><span data-i18n="t0702">QHSE</span></a>
+        <a href="csr.html#esg"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 4C10 4 4 10 4 18c0 .5.03 1 .08 1.5"/><path d="M20 4c0 10-6 16-14 16"/><path d="M9 11c3 0 5 2 5 5"/></svg><span data-i18n="t0705">ESG Reporting</span></a>
+        <a href="about.html#innovation"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6"/><path d="M10 21h4"/><path d="M12 3a6 6 0 0 0-3.5 10.9c.4.3.5.8.5 1.3V16h6v-.8c0-.5.1-1 .5-1.3A6 6 0 0 0 12 3z"/></svg><span data-i18n="t0706">Innovation & Technology</span></a>
+        </div>
+      </div>
+      <a href="team.html"><span data-i18n="t0003">Team</span></a>
+      <a href="services.html"><span data-i18n="t0004">Services</span></a>
+      <a href="projects.html"><span data-i18n="t0005">Projects</span></a>
+      <a href="careers.html"><span data-i18n="t0006">Careers</span></a>
+      <a href="contact.html"><span data-i18n="t0007">Contact</span></a>
+    </nav>
+    <button class="lang-toggle" data-lang-toggle type="button" aria-label="Switch language"><span data-lang-label>العربية</span></button>
+    <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">☰</button><a class="header-yearof-badge" href="https://uaeyearof.ae/en/2026" target="_blank" rel="noopener" aria-label="UAE Year of Family 2026"><img src="https://api.uaeyearof.ae/uploads/logo_light_2026_41ab0be9f8.svg" alt="UAE Year of Family 2026"></a>
+  </div>
+</header>
+
+<section class="hero page-hero">
+  <div class="hero-bg" style="background-image:url('images/csr/csr-blood-donation-closeup.jpg');"></div>
+  <div class="hero-scrim"></div>
+  <div class="wrap hero-inner">
+    <div class="eyebrow"><span data-i18n="t0635">Corporate Social Responsibility</span></div>
+    <h1><span data-i18n="t0636">Giving back, beyond the build.</span></h1>
+  </div>
+</section>
+
+<section class="on-paper" id="esg">
+  <div class="wrap two-col">
+    <div>
+      <div class="pill"><span data-i18n="t0637">Our Commitment</span></div>
+      <h2 style="font-size:clamp(26px,3.2vw,38px);margin-bottom:24px;"><span data-i18n="t0638">Building communities, not just structures</span></h2>
+    </div>
+    <div class="lead-body">
+      <p><span data-i18n="t0639">MENASCO is committed to creating a positive impact through meaningful community initiatives that promote wellbeing, sustainability and social responsibility.</span></p>
+      <p><span data-i18n="t0640">Beyond delivering engineering excellence on site, our teams regularly step forward for the communities we build in — from blood donation drives to health and wellbeing partnerships across our project locations.</span></p>
+    </div>
+  </div>
+</section>
+
+<section class="on-dark blueprint">
+  <div class="wrap">
+    <div class="csr-feature" data-reveal>
+      <div class="csr-copy">
+        <div class="cap"><span data-i18n="t0641">Community Health</span></div>
+        <h2 style="color:var(--paper-0);"><span data-i18n="t0642">Donate Blood, Save Lives</span></h2>
+        <p><span data-i18n="t0643">In partnership with Dubai Health, MENASCO hosted a blood donation drive at our Mangrove Residences project site in Expo City Dubai — bringing the donation bus directly to our workforce.</span></p>
+        <p><span data-i18n="t0644">Employees and site teams stepped up to roll up their sleeves and give back, turning a busy construction site into a place where a small act made a real difference to patients across Dubai.</span></p>
+      </div>
+      <div class="csr-photos">
+        <div class="ph" style="aspect-ratio:3/4;"><img src="images/csr/csr-blood-donation-closeup.jpg" alt="A donor giving blood during the MENASCO blood donation drive"></div>
+        <div class="ph" style="aspect-ratio:3/4;"><img src="images/csr/csr-blood-donation-menasco-vest.jpg" alt="MENASCO team member beside the Dubai Health 'Save a Life Today' blood donation bus"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="on-paper">
+  <div class="wrap">
+    <div class="csr-feature reverse" data-reveal>
+      <div class="csr-copy">
+        <div class="cap"><span data-i18n="t0645">Partnership</span></div>
+        <h2><span data-i18n="t0646">A Partnership for Community Wellbeing</span></h2>
+        <p><span data-i18n="t0647">Our HSE team met with hospital partners to strengthen the healthcare support behind our community initiatives — building the relationships that make drives like our blood donation campaign possible.</span></p>
+      </div>
+      <div class="csr-photos">
+        <div class="ph ph-lg"><img src="images/csr/csr-hospital-partnership-group.jpg" alt="MENASCO team with hospital partners"></div>
+        <div class="ph" style="grid-column:1/-1;aspect-ratio:16/9;"><img src="images/csr/csr-hospital-partnership-hse-manager.jpg" alt="MENASCO HSE Manager in discussion with hospital staff"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="on-dark blueprint">
+  <div class="wrap">
+    <div class="ticks" style="padding:56px 40px;border:1px solid var(--line);text-align:center;">
+      <span class="tick-br"></span><span class="tick-bl"></span>
+      <h2 style="color:var(--paper-0);font-size:clamp(26px,3.2vw,40px);margin:0 auto 18px;max-width:22ch;"><span data-i18n="t0648">More Initiatives, More Impact.</span></h2>
+      <p style="color:var(--gold-300);font-family:var(--font-mono);font-size:13.5px;letter-spacing:.14em;text-transform:uppercase;max-width:56ch;margin:0 auto 30px;"><span data-i18n="t0649">More community initiatives are on the way — follow us to stay updated</span></p>
+      <div class="hero-cta" style="display:flex;gap:16px;justify-content:center;flex-wrap:wrap;">
+        <a href="https://www.instagram.com/menasco_uae/" target="_blank" rel="noopener" class="btn btn-gold"><span data-i18n="t0650">Follow Our Journey</span></a>
+        <a href="contact.html" class="btn btn-ghost"><span data-i18n="t0161">Get in Touch</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap footer-grid">
+    <div>
+      <div class="logo"><img src="https://menascouae.com/wp-content/uploads/2025/11/Menasco-Logo-white.png" alt="MENASCO"></div>
+      <p><span data-i18n="t0100">Today, MENASCO continues to build the future on a foundation of innovation, integrity &amp; excellence. Because at MENASCO, where innovation meets reliability.</span></p>
+    </div>
+    <div>
+      <h4><span data-i18n="t0101">Navigate</span></h4>
+      <ul>
+        <li><a href="index.html"><span data-i18n="t0001">Home</span></a></li>
+        <li><a href="about.html"><span data-i18n="t0102">About us</span></a></li>
+        <li><a href="team.html"><span data-i18n="t0103">Our Team</span></a></li>
+        <li><a href="services.html"><span data-i18n="t0004">Services</span></a></li>
+        <li><a href="projects.html"><span data-i18n="t0005">Projects</span></a></li>
+        <li><a href="careers.html"><span data-i18n="t0006">Careers</span></a></li>        <li><a href="contact.html"><span data-i18n="t0104">Contact us</span></a></li>
+      </ul>
+    </div>
+    <div>
+      <h4><span data-i18n="t0105">Head Office</span></h4>
+      <ul>
+        <li><span data-i18n="t0106">MMC Building, Al Jaddaf, Dubai</span></li>
+        <li><a href="tel:+97142611164">+971 4 261 1164</a></li>
+        <li><a href="tel:+97142611167">+971 4 261 1167</a></li>
+        <li><a href="mailto:info@menascouae.com"><span data-i18n="t0107">info@menascouae.com</span></a></li>
+      </ul>
+    </div>
+    <div>
+      <h4><span data-i18n="t0108">Certifications</span></h4>
+      <ul>
+        <li><a href="certificates/MENASCO-ISO-9001.pdf" target="_blank" rel="noopener"><span data-i18n="t0073">ISO 9001:2015</span></a></li>
+        <li><a href="certificates/MENASCO-ISO-14001.pdf" target="_blank" rel="noopener"><span data-i18n="t0076">ISO 14001:2015</span></a></li>
+        <li><a href="certificates/MENASCO-QHSE-Policy-2026.pdf" target="_blank" rel="noopener"><span data-i18n="t0109">QHSE Policy 2026</span></a></li>
+        <li><a href="about.html#resources"><span data-i18n="t0110">Guidelines &amp; Sustainability</span></a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap footer-bottom">
+    <div><span data-i18n="t0111">© 2012 – 2026 MENASCO. All Rights Reserved.</span></div>
+    <a class="yearof-badge" href="https://uaeyearof.ae/en/2026" target="_blank" rel="noopener" aria-label="UAE Year of Family 2026">
+      <img src="https://api.uaeyearof.ae/uploads/logo_light_2026_41ab0be9f8.svg" alt="UAE Year of Family 2026">
+    </a>
+    <div class="social-row">
+      <a href="https://www.linkedin.com/company/menasco/" target="_blank" rel="noopener" aria-label="LinkedIn"><img src="images/linkedin-icon.png" alt="LinkedIn" class="social-icon"></a>
+      <a href="https://www.instagram.com/menasco_uae/" target="_blank" rel="noopener" aria-label="Instagram"><img src="images/instagram-icon.png" alt="Instagram" class="social-icon"></a>
+      <a href="https://x.com/menasco_uae" target="_blank" rel="noopener"><span data-i18n="t0114">X</span></a>
+    </div>
+  </div>
+</footer>
+
+<script src="js/i18n-data.js"></script>
+<script src="js/i18n.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

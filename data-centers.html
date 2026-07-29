@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Data Center Solutions — MENASCO</title>
+<meta name="description" content="MENASCO delivers integrated mission-critical MEP & infrastructure solutions for data centers across the UAE — critical power, precision cooling, automation, ELV & testing/commissioning.">
+<link rel="icon" href="https://menascouae.com/wp-content/uploads/2025/10/Menasco-Favicon.png">
+<link rel="stylesheet" href="css/styles.css">
+<style>
+  .dc-grid{display:flex;flex-wrap:wrap;gap:1px;margin-top:40px;}
+  .dc-card{background:var(--paper-0);border:1px solid var(--line-dark);padding:30px 28px;flex:1 1 260px;max-width:calc(25% - 1px);}
+  .dc-card .dc-code{font-family:var(--font-mono);font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--gold-600);margin-bottom:14px;}
+  .dc-card h3{font-size:18px;margin-bottom:12px;line-height:1.3;}
+  .dc-card p{color:var(--ink-700);font-size:14px;line-height:1.7;}
+  @media (max-width:980px){.dc-card{max-width:calc(33.333% - 1px);}}
+  @media (max-width:700px){.dc-card{max-width:calc(50% - 1px);}}
+  @media (max-width:480px){.dc-card{max-width:100%;}}
+
+  .dc-proj-grid{display:flex;flex-wrap:wrap;gap:1px;margin-top:40px;}
+  .dc-proj{background:var(--navy-900);border:1px solid var(--line);padding:30px 28px;flex:1 1 260px;max-width:calc(25% - 1px);}
+  .dc-proj .dc-code{font-family:var(--font-mono);font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--gold-300);margin-bottom:10px;}
+  .dc-proj h3{color:var(--paper-0);font-size:19px;margin-bottom:4px;}
+  .dc-proj .loc{font-family:var(--font-mono);font-size:11.5px;letter-spacing:.05em;text-transform:uppercase;color:var(--steel-300);margin-bottom:14px;}
+  .dc-proj p{color:var(--steel-300);font-size:14px;line-height:1.7;}
+  @media (max-width:980px){.dc-proj{max-width:calc(33.333% - 1px);}}
+  @media (max-width:700px){.dc-proj{max-width:calc(50% - 1px);}}
+  @media (max-width:480px){.dc-proj{max-width:100%;}}
+
+  .dc-cta-tile{background:var(--gold-500) !important;display:flex;flex-direction:column;justify-content:center;border-color:var(--gold-500) !important;}
+  .dc-cta-tile h3, .dc-cta-tile p{color:var(--navy-950) !important;}
+  .dc-cta-tile .dc-code{color:var(--navy-900) !important;opacity:.7;}
+  .dc-cta-tile .btn{margin-top:16px;display:inline-block;width:fit-content;background:var(--navy-950);color:var(--paper-0);border-color:var(--navy-950);}
+
+  .dc-faq{margin-top:36px;border-top:1px solid var(--line-dark);}
+  .dc-faq details{border-bottom:1px solid var(--line-dark);padding:22px 0;}
+  .dc-faq summary{cursor:pointer;list-style:none;font-family:var(--font-display);font-weight:700;font-size:17px;color:var(--navy-900);display:flex;justify-content:space-between;align-items:center;gap:20px;}
+  .dc-faq summary::-webkit-details-marker{display:none;}
+  .dc-faq summary::after{content:"+";font-family:var(--font-mono);font-size:20px;color:var(--gold-600);flex:0 0 auto;}
+  .dc-faq details[open] summary::after{content:"–";}
+  .dc-faq .faq-a{color:var(--ink-700);font-size:14.5px;line-height:1.8;margin-top:16px;max-width:74ch;}
+
+  .dc-prefab{margin-top:0;padding:36px 34px;border:1px solid var(--line);background:rgba(255,255,255,.03);}
+  .dc-prefab h3{color:var(--paper-0);font-size:20px;margin-bottom:14px;}
+  .dc-prefab p{color:var(--steel-300);font-size:14.5px;line-height:1.8;}
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap bar">
+    <a href="index.html" class="logo"><img src="images/menasco-logo-header-white.png" alt="MENASCO"></a>
+    <nav>
+      <a href="index.html"><span data-i18n="t0001">Home</span></a>
+      <div class="nav-item">
+        <a href="about.html"><span data-i18n="t0002">About</span></a>
+        <div class="nav-dropdown">
+        <a href="about.html#qhse"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6l7-3z"/><path d="M9 12l2 2 4-4"/></svg><span data-i18n="t0702">QHSE</span></a>
+        <a href="csr.html#esg"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 4C10 4 4 10 4 18c0 .5.03 1 .08 1.5"/><path d="M20 4c0 10-6 16-14 16"/><path d="M9 11c3 0 5 2 5 5"/></svg><span data-i18n="t0705">ESG Reporting</span></a>
+        <a href="about.html#innovation"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6"/><path d="M10 21h4"/><path d="M12 3a6 6 0 0 0-3.5 10.9c.4.3.5.8.5 1.3V16h6v-.8c0-.5.1-1 .5-1.3A6 6 0 0 0 12 3z"/></svg><span data-i18n="t0706">Innovation & Technology</span></a>
+        </div>
+      </div>
+      <a href="team.html"><span data-i18n="t0003">Team</span></a>
+      <a href="services.html"><span data-i18n="t0004">Services</span></a>
+      <a href="projects.html"><span data-i18n="t0005">Projects</span></a>
+      <a href="careers.html"><span data-i18n="t0006">Careers</span></a>
+      <a href="contact.html"><span data-i18n="t0007">Contact</span></a>
+    </nav>
+    <button class="lang-toggle" data-lang-toggle type="button" aria-label="Switch language"><span data-lang-label>العربية</span></button>
+    <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">☰</button><a class="header-yearof-badge" href="https://uaeyearof.ae/en/2026" target="_blank" rel="noopener" aria-label="UAE Year of Family 2026"><img src="https://api.uaeyearof.ae/uploads/logo_light_2026_41ab0be9f8.svg" alt="UAE Year of Family 2026"></a>
+  </div>
+</header>
+
+<section class="video-feature" style="min-height:520px;">
+  <video autoplay muted loop playsinline poster="videos/data-center-poster.jpg">
+    <source src="videos/data-center.mp4" type="video/mp4">
+  </video>
+  <div class="vf-scrim"></div>
+  <div class="wrap">
+    <div class="vf-content" style="max-width:680px;">
+      <div class="eyebrow" style="color:var(--gold-300);"><span data-i18n="t0029">Critical Infrastructure</span></div>
+      <h2><span data-i18n="t0326">Engineering Reliable Data Center Infrastructure for the Digital Future</span></h2>
+      <p><span data-i18n="t0327">Building high-performance mission-critical environments designed to power the future of digital infrastructure with reliability, efficiency &amp; operational continuity.</span></p>
+    </div>
+  </div>
+</section>
+
+<section class="on-paper">
+  <div class="wrap two-col" style="align-items:start;">
+    <div>
+      <div class="pill"><span data-i18n="t0328">Building the Backbone of the Digital Future</span></div>
+      <h2 style="font-size:clamp(24px,3vw,32px);margin-bottom:22px;"><span data-i18n="t0329">A trusted mission-critical MEP partner</span></h2>
+    </div>
+    <div class="lead-body">
+      <p><span data-i18n="t0330">MENASCO is a trusted MEP &amp; infrastructure partner delivering end-to-end mission-critical data center solutions across the UAE. We specialize in the design coordination, engineering, installation, testing &amp; commissioning of high-performance data centre environments built to support reliability, operational continuity &amp; future scalability.</span></p>
+      <p><span data-i18n="t0331">With extensive experience in complex &amp; mission-critical projects, MENASCO delivers integrated solutions covering critical power infrastructure, precision cooling systems, automation, fire protection, ELV &amp; smart building technologies — all engineered to meet the demanding requirements of modern digital infrastructure.</span></p>
+      <p><span data-i18n="t0332">Our expertise extends across the full project lifecycle, from early-stage coordination &amp; value engineering to final commissioning &amp; operational readiness, ensuring efficient execution, optimized performance &amp; long-term reliability.</span></p>
+      <p><span data-i18n="t0333">At MENASCO, we are committed to delivering resilient, scalable &amp; future-ready infrastructure that supports the evolving needs of data-driven industries &amp; the growing digital economy.</span></p>
+    </div>
+  </div>
+</section>
+
+<section class="on-dark blueprint">
+  <div class="wrap">
+    <div class="section-head">
+      <h2><span data-i18n="t0334">Our Data Centre Capabilities</span></h2>
+      <p class="desc"><span data-i18n="t0335">Complete MEP &amp; infrastructure solutions for mission-critical data centre environments, covering full systems coordination, installation, testing &amp; commissioning.</span></p>
+    </div>
+    <div class="dc-grid" style="background:var(--line);border-color:var(--line);">
+      <div class="dc-card">
+        <div class="dc-code"><span data-i18n="t0336">DC — 01</span></div>
+        <h3><span data-i18n="t0337">Complete MEP &amp; Infrastructure Solutions</span></h3>
+        <p><span data-i18n="t0338">Integrated electromechanical &amp; infrastructure solutions for mission-critical data centre environments, covering complete MEP systems coordination, installation, testing &amp; commissioning.</span></p>
+      </div>
+      <div class="dc-card">
+        <div class="dc-code"><span data-i18n="t0339">DC — 02</span></div>
+        <h3><span data-i18n="t0340">Critical Power Infrastructure</span></h3>
+        <p><span data-i18n="t0341">Installation of Medium Voltage (MV), Low Voltage (LV), generators, UPS systems &amp; backup power solutions designed to ensure operational continuity &amp; maximum uptime.</span></p>
+      </div>
+      <div class="dc-card">
+        <div class="dc-code"><span data-i18n="t0342">DC — 03</span></div>
+        <h3><span data-i18n="t0343">Cooling &amp; Precision HVAC Systems</span></h3>
+        <p><span data-i18n="t0344">Design and execution of advanced HVAC systems, chilled water networks, precision cooling solutions &amp; containment systems tailored for air-cooled and direct-to-chip liquid-cooled data centre operations.</span></p>
+      </div>
+      <div class="dc-card">
+        <div class="dc-code"><span data-i18n="t0345">DC — 04</span></div>
+        <h3><span data-i18n="t0346">Automation &amp; Smart Control Systems</span></h3>
+        <p><span data-i18n="t0347">Integration of BMS, PLC, monitoring systems &amp; smart infrastructure technologies to support efficient facility management and real-time operational monitoring.</span></p>
+      </div>
+      <div class="dc-card">
+        <div class="dc-code"><span data-i18n="t0348">DC — 05</span></div>
+        <h3><span data-i18n="t0349">Security &amp; ELV Systems</span></h3>
+        <p><span data-i18n="t0350">Implementation of integrated security, access control, surveillance &amp; ELV solutions aligned with mission-critical operational and cybersecurity requirements.</span></p>
+      </div>
+      <div class="dc-card">
+        <div class="dc-code"><span data-i18n="t0351">DC — 06</span></div>
+        <h3><span data-i18n="t0352">Testing, Commissioning &amp; Performance Validation</span></h3>
+        <p><span data-i18n="t0353">Comprehensive testing and commissioning processes ensuring system reliability, operational readiness, efficiency &amp; compliance with international data centre standards.</span></p>
+      </div>
+      <div class="dc-card">
+        <div class="dc-code"><span data-i18n="t0354">DC — 07</span></div>
+        <h3><span data-i18n="t0355">Scalable &amp; Future-Ready Infrastructure</span></h3>
+        <p><span data-i18n="t0356">Engineering flexible and scalable infrastructure solutions designed to support future expansion, technology upgrades &amp; evolving operational demands.</span></p>
+      </div>
+      <div class="dc-card dc-cta-tile">
+        <div class="dc-code"><span data-i18n="t0357">DC — 08</span></div>
+        <h3><span data-i18n="t0358">Have a Specific Requirement?</span></h3>
+        <p><span data-i18n="t0359">Talk to our engineering team about your data centre project — from greenfield builds to live-load upgrades.</span></p>
+        <a href="contact.html" class="btn"><span data-i18n="t0360">Start a Conversation</span></a>
+      </div>
+    </div>
+
+    <div class="dc-prefab" style="margin-top:1px;">
+      <h3><span data-i18n="t0361">Integrated Prefabrication &amp; Modular MEP Delivery for Data Centres</span></h3>
+      <p><span data-i18n="t0362">MENASCO has the capability to develop and deliver fully coordinated prefabricated MEP solutions for data center projects, including modular pipe racks, corridor modules, plantroom skids, riser modules, valve assemblies, and support frames. These solutions are engineered through early BIM coordination, factory-controlled fabrication, pre-assembly, testing where applicable, and planned logistics to site.</span></p>
+    </div>
+  </div>
+</section>
+
+<section class="on-paper">
+  <div class="wrap">
+    <div class="section-head">
+      <h2><span data-i18n="t0363">Featured Data Center Projects</span></h2>
+      <p class="desc"><span data-i18n="t0364">MENASCO delivers integrated mission-critical infrastructure solutions designed for maximum reliability, operational continuity &amp; scalable performance.</span></p>
+    </div>
+    <div class="dc-proj-grid">
+      <div class="dc-proj">
+        <div class="dc-code"><span data-i18n="t0365">Retrofit — 12 MW IT</span></div>
+        <h3><span data-i18n="t0366">UAE, Abu Dhabi</span></h3>
+        <div class="loc"><span data-i18n="t0367">Uptime Tier III Certified</span></div>
+        <p><span data-i18n="t0368">Design, construction &amp; commissioning of a 12MW hyperscale data center, with full compliance with local authority and client requirements.</span></p>
+      </div>
+      <div class="dc-proj">
+        <div class="dc-code"><span data-i18n="t0369">Turnkey — 24 MW IT</span></div>
+        <h3><span data-i18n="t0366">UAE, Abu Dhabi</span></h3>
+        <div class="loc"><span data-i18n="t0370">Design · Build · RFS Handover</span></div>
+        <p><span data-i18n="t0371">Turnkey solution for a 24MW modular data center, including design, build &amp; operational handover (Ready-for-Service).</span></p>
+      </div>
+      <div class="dc-proj">
+        <div class="dc-code"><span data-i18n="t0372">Upgrade Work — 2.4 MW IT</span></div>
+        <h3><span data-i18n="t0373">UAE, Dubai</span></h3>
+        <div class="loc"><span data-i18n="t0374">Live Critical Load</span></div>
+        <p><span data-i18n="t0375">Maintenance for the smart busway &amp; RTOB, and replacement of the rPDUs for the full IT racks — without interrupting the critical load.</span></p>
+      </div>
+      <div class="dc-proj">
+        <div class="dc-code"><span data-i18n="t0376">Confidential — 6 MW IT</span></div>
+        <h3><span data-i18n="t0366">UAE, Abu Dhabi</span></h3>
+        <div class="loc"><span data-i18n="t0367">Uptime Tier III Certified</span></div>
+        <p><span data-i18n="t0377">Design, construction &amp; commissioning of a hyperscale data center, with full compliance with local authority &amp; client requirements.</span></p>
+      </div>
+      <div class="dc-proj">
+        <div class="dc-code"><span data-i18n="t0378">Upgrade Work — 800 KW IT</span></div>
+        <h3><span data-i18n="t0373">UAE, Dubai</span></h3>
+        <div class="loc"><span data-i18n="t0374">Live Critical Load</span></div>
+        <p><span data-i18n="t0375">Maintenance for the smart busway &amp; RTOB, and replacement of the rPDUs for the full IT racks — without interrupting the critical load.</span></p>
+      </div>
+      <div class="dc-proj">
+        <div class="dc-code"><span data-i18n="t0379">Confidential — 12 MW IT</span></div>
+        <h3><span data-i18n="t0366">UAE, Abu Dhabi</span></h3>
+        <div class="loc"><span data-i18n="t0367">Uptime Tier III Certified</span></div>
+        <p><span data-i18n="t0380">Design, construction &amp; commissioning of a hyperscale data center, with full compliance with local authority and client requirements.</span></p>
+      </div>
+      <div class="dc-proj">
+        <div class="dc-code"><span data-i18n="t0381">Upgrade Work</span></div>
+        <h3><span data-i18n="t0366">UAE, Abu Dhabi</span></h3>
+        <div class="loc"><span data-i18n="t0382">NVIDIA NVL72 GB300</span></div>
+        <p><span data-i18n="t0383">Led the design &amp; implementation coordination for the region's first NVIDIA NVL72 GB300 cluster, working closely with all project stakeholders to ensure successful technical integration &amp; delivery.</span></p>
+      </div>
+      <div class="dc-proj dc-cta-tile">
+        <h3><span data-i18n="t0384">Planning a Data Centre Build?</span></h3>
+        <p><span data-i18n="t0385">From hyperscale campuses to live critical-load upgrades — let's discuss your project requirements.</span></p>
+        <a href="contact.html" class="btn"><span data-i18n="t0013">Start a Project</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="on-dark">
+  <div class="wrap">
+    <div class="section-head">
+      <h2><span data-i18n="t0386">FAQ's</span></h2>
+    </div>
+    <div class="dc-faq" style="background:var(--paper-0);padding:0 34px;border-color:var(--line-dark);">
+      <details>
+        <summary><span data-i18n="t0387">What does a Data Center Contractor in the UAE provide?</span></summary>
+        <div class="faq-a"><span data-i18n="t0388">MENASCO, as a specialized Data Center MEP Contractor, delivers integrated engineering solutions including power infrastructure, cooling systems, fire protection, monitoring systems, and mission-critical MEP services designed to ensure reliability, scalability, operational continuity, and high-performance data center environments.</span></div>
+      </details>
+      <details>
+        <summary><span data-i18n="t0389">How do MENASCO's data center solutions ensure reliability?</span></summary>
+        <div class="faq-a"><span data-i18n="t0390">MENASCO ensures reliability through mission-critical MEP systems, redundant power infrastructure, precision cooling solutions, continuous monitoring, and engineered designs focused on uptime, operational continuity, and system stability. Our approach combines high-quality execution, advanced coordination, and performance-driven solutions to support resilient and future-ready data center environments.</span></div>
+      </details>
+      <details>
+        <summary><span data-i18n="t0391">Do you support scalable and future-ready data center expansion?</span></summary>
+        <div class="faq-a"><span data-i18n="t0392">Absolutely. MENASCO designs scalable and adaptable data center infrastructures built to support future growth and evolving operational demands. Our solutions are engineered for seamless expansion of power, cooling, and critical MEP systems, enabling long-term flexibility, technology integration, and efficient performance without major operational disruptions.</span></div>
+      </details>
+      <details>
+        <summary><span data-i18n="t0393">What is involved in MENASCO's Data Center Installation process?</span></summary>
+        <div class="faq-a"><span data-i18n="t0394">MENASCO provides end-to-end data center installation solutions, including site assessment, MEP coordination, installation of critical power and cooling systems, containment solutions, BMS integration, testing &amp; commissioning, and final project handover. Our approach ensures efficient execution, operational readiness, compliance, and reliable long-term performance for mission-critical environments.</span></div>
+      </details>
+      <details>
+        <summary><span data-i18n="t0395">What industries benefit from MENASCO's data center services?</span></summary>
+        <div class="faq-a"><span data-i18n="t0396">MENASCO delivers mission-critical data center solutions for a wide range of industries, including finance, healthcare, government, telecommunications, cloud services, technology providers, e-commerce, and large enterprises. Our expertise supports organizations that require secure, reliable, and high-availability digital infrastructure.</span></div>
+      </details>
+      <details>
+        <summary><span data-i18n="t0397">Why choose MENASCO as a Data Center Contractor in the UAE?</span></summary>
+        <div class="faq-a"><span data-i18n="t0398">MENASCO combines advanced engineering expertise, mission-critical MEP capabilities, and high-performance project delivery to provide reliable and scalable data center solutions. Our focus on quality, precision, operational continuity, and future-ready infrastructure enables clients to achieve secure, efficient, and resilient digital environments.</span></div>
+      </details>
+      <details>
+        <summary><span data-i18n="t0399">Do you provide Testing &amp; Commissioning for data centers?</span></summary>
+        <div class="faq-a"><span data-i18n="t0400">Yes. MENASCO delivers comprehensive Testing &amp; Commissioning (T&amp;C) services for mission-critical systems, ensuring all power, cooling, fire protection, and monitoring systems operate efficiently, safely, and according to international performance standards before handover.</span></div>
+      </details>
+      <details>
+        <summary><span data-i18n="t0401">Can MENASCO handle mission-critical MEP coordination for complex data center projects?</span></summary>
+        <div class="faq-a"><span data-i18n="t0402">Absolutely. MENASCO specializes in coordinated mission-critical MEP execution, integrating mechanical, electrical, plumbing, ELV, and fire protection systems with high precision to support uninterrupted operations and maximum efficiency.</span></div>
+      </details>
+      <details>
+        <summary><span data-i18n="t0403">Do your data center solutions support energy efficiency and sustainability?</span></summary>
+        <div class="faq-a"><span data-i18n="t0404">Yes. MENASCO integrates energy-efficient cooling systems, optimized power infrastructure, smart monitoring technologies, and sustainable engineering practices to support lower operational costs and environmentally responsible performance.</span></div>
+      </details>
+      <details>
+        <summary><span data-i18n="t0405">What makes data center MEP projects different from conventional projects?</span></summary>
+        <div class="faq-a"><span data-i18n="t0406">Data center projects require significantly higher levels of reliability, precision, redundancy, and operational continuity. MENASCO applies mission-critical engineering standards focused on uptime, thermal management, backup power, system resilience, and future scalability.</span></div>
+      </details>
+      <details>
+        <summary><span data-i18n="t0407">Does MENASCO support retrofit and upgrade works for existing data centers?</span></summary>
+        <div class="faq-a"><span data-i18n="t0408">Yes. MENASCO provides retrofit, upgrade &amp; expansion solutions for existing data center facilities, including power upgrades, cooling optimization, infrastructure enhancement, and system modernization while minimizing operational disruption.</span></div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section class="cta-banner">
+  <div class="wrap">
+    <div class="eyebrow" style="color:var(--gold-300);justify-content:center;margin-bottom:20px;"><span data-i18n="t0097">Where Innovation Meets Reliability</span></div>
+    <h2><span data-i18n="t0409">Planning a data center project?</span></h2>
+    <div class="cta-row">
+      <a href="contact.html" class="btn btn-gold"><span data-i18n="t0008">Request a Quote</span></a>
+      <a href="services.html" class="btn btn-ghost"><span data-i18n="t0410">View All Services</span></a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap footer-grid">
+    <div>
+      <div class="logo"><img src="https://menascouae.com/wp-content/uploads/2025/11/Menasco-Logo-white.png" alt="MENASCO"></div>
+      <p><span data-i18n="t0100">Today, MENASCO continues to build the future on a foundation of innovation, integrity &amp; excellence. Because at MENASCO, where innovation meets reliability.</span></p>
+    </div>
+    <div>
+      <h4><span data-i18n="t0101">Navigate</span></h4>
+      <ul>
+        <li><a href="index.html"><span data-i18n="t0001">Home</span></a></li>
+        <li><a href="about.html"><span data-i18n="t0102">About us</span></a></li>
+        <li><a href="team.html"><span data-i18n="t0103">Our Team</span></a></li>
+        <li><a href="services.html"><span data-i18n="t0004">Services</span></a></li>
+        <li><a href="projects.html"><span data-i18n="t0005">Projects</span></a></li>
+        <li><a href="careers.html"><span data-i18n="t0006">Careers</span></a></li>        <li><a href="contact.html"><span data-i18n="t0104">Contact us</span></a></li>
+      </ul>
+    </div>
+    <div>
+      <h4><span data-i18n="t0105">Head Office</span></h4>
+      <ul>
+        <li><span data-i18n="t0106">MMC Building, Al Jaddaf, Dubai</span></li>
+        <li><a href="tel:+97142611164">+971 4 261 1164</a></li>
+        <li><a href="tel:+97142611167">+971 4 261 1167</a></li>
+        <li><a href="mailto:info@menascouae.com"><span data-i18n="t0107">info@menascouae.com</span></a></li>
+      </ul>
+    </div>
+    <div>
+      <h4><span data-i18n="t0108">Certifications</span></h4>
+      <ul>
+        <li><a href="certificates/MENASCO-ISO-9001.pdf" target="_blank" rel="noopener"><span data-i18n="t0073">ISO 9001:2015</span></a></li>
+        <li><a href="certificates/MENASCO-ISO-14001.pdf" target="_blank" rel="noopener"><span data-i18n="t0076">ISO 14001:2015</span></a></li>
+        <li><a href="certificates/MENASCO-QHSE-Policy-2026.pdf" target="_blank" rel="noopener"><span data-i18n="t0109">QHSE Policy 2026</span></a></li>
+        <li><a href="about.html#resources"><span data-i18n="t0110">Guidelines &amp; Sustainability</span></a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap footer-bottom">
+    <div><span data-i18n="t0111">© 2012 – 2026 MENASCO. All Rights Reserved.</span></div>
+    <a class="yearof-badge" href="https://uaeyearof.ae/en/2026" target="_blank" rel="noopener" aria-label="UAE Year of Family 2026">
+      <img src="https://api.uaeyearof.ae/uploads/logo_light_2026_41ab0be9f8.svg" alt="UAE Year of Family 2026">
+    </a>
+    <div class="social-row">
+      <a href="https://www.linkedin.com/company/menasco/" target="_blank" rel="noopener" aria-label="LinkedIn"><img src="images/linkedin-icon.png" alt="LinkedIn" class="social-icon"></a>
+      <a href="https://www.instagram.com/menasco_uae/" target="_blank" rel="noopener" aria-label="Instagram"><img src="images/instagram-icon.png" alt="Instagram" class="social-icon"></a>
+      <a href="https://x.com/menasco_uae" target="_blank" rel="noopener"><span data-i18n="t0114">X</span></a>
+    </div>
+  </div>
+</footer>
+
+<script src="js/i18n-data.js"></script>
+<script src="js/i18n.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

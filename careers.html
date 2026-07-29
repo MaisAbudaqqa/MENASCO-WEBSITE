@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Careers — MENASCO</title>
+<meta name="description" content="Build your career with MENASCO — join the team delivering MEP &amp; ELV excellence across the UAE, KSA, Egypt and the UK.">
+<link rel="icon" href="https://menascouae.com/wp-content/uploads/2025/10/Menasco-Favicon.png">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap bar">
+    <a href="index.html" class="logo"><img src="images/menasco-logo-header-white.png" alt="MENASCO"></a>
+    <nav>
+      <a href="index.html"><span data-i18n="t0001">Home</span></a>
+      <div class="nav-item">
+        <a href="about.html"><span data-i18n="t0002">About</span></a>
+        <div class="nav-dropdown">
+        <a href="about.html#qhse"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6l7-3z"/><path d="M9 12l2 2 4-4"/></svg><span data-i18n="t0702">QHSE</span></a>
+        <a href="csr.html#esg"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 4C10 4 4 10 4 18c0 .5.03 1 .08 1.5"/><path d="M20 4c0 10-6 16-14 16"/><path d="M9 11c3 0 5 2 5 5"/></svg><span data-i18n="t0705">ESG Reporting</span></a>
+        <a href="about.html#innovation"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6"/><path d="M10 21h4"/><path d="M12 3a6 6 0 0 0-3.5 10.9c.4.3.5.8.5 1.3V16h6v-.8c0-.5.1-1 .5-1.3A6 6 0 0 0 12 3z"/></svg><span data-i18n="t0706">Innovation & Technology</span></a>
+        </div>
+      </div>
+      <a href="team.html"><span data-i18n="t0003">Team</span></a>
+      <a href="services.html"><span data-i18n="t0004">Services</span></a>
+      <a href="projects.html"><span data-i18n="t0005">Projects</span></a>
+      <a href="careers.html" class="active"><span data-i18n="t0006">Careers</span></a>
+      <a href="contact.html"><span data-i18n="t0007">Contact</span></a>
+    </nav>
+    <button class="lang-toggle" data-lang-toggle type="button" aria-label="Switch language"><span data-lang-label>العربية</span></button>
+    <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">☰</button><a class="header-yearof-badge" href="https://uaeyearof.ae/en/2026" target="_blank" rel="noopener" aria-label="UAE Year of Family 2026"><img src="https://api.uaeyearof.ae/uploads/logo_light_2026_41ab0be9f8.svg" alt="UAE Year of Family 2026"></a>
+  </div>
+</header>
+
+<section class="hero page-hero">
+  <div class="hero-bg" style="background-image:url('https://menascouae.com/wp-content/uploads/2025/12/Vela-Omniyat-scaled.png');"></div>
+  <div class="hero-scrim"></div>
+  <div class="wrap hero-inner">
+    <div class="eyebrow"><span data-i18n="t0006">Careers</span></div>
+    <h1><span data-i18n="t0310">Build the future with us.</span></h1>
+    <p class="lede"><span data-i18n="t0311">MENASCO is always looking for engineers, technicians and project talent who want to work on landmark developments across the region. Explore where you'd fit and apply below.</span></p>
+  </div>
+</section>
+
+<section id="openings">
+  <div class="wrap">
+
+    <!-- Job list view -->
+    <div id="jobsListView">
+      <div class="job-search-panel ticks">
+        <div class="eyebrow" style="color:var(--gold-600);"><span data-i18n="t0594">Search Current Vacancies</span></div>
+        <h2 style="font-size:clamp(22px,2.6vw,32px);color:var(--navy-900);margin-top:14px;"><span data-i18n="t0595">Find the Right Opportunity</span></h2>
+        <div class="job-filters-grid">
+          <div class="jf-field jf-search">
+            <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>
+            <input type="text" id="jobSearchInput" placeholder="Search by role or title">
+          </div>
+          <div class="jf-field">
+            <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18 14 14 0 0 1 0-18z"/></svg>
+            <select id="jobCountrySelect"><option value="" data-i18n="t0596">All Countries</option></select>
+          </div>
+          <div class="jf-field">
+            <svg viewBox="0 0 24 24"><path d="M12 21s7-6.5 7-12a7 7 0 0 0-14 0c0 5.5 7 12 7 12z"/><circle cx="12" cy="9" r="2.4"/></svg>
+            <select id="jobCitySelect"><option value="" data-i18n="t0597">Filter by city...</option></select>
+          </div>
+          <div class="jf-field">
+            <svg viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="1.5"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/></svg>
+            <select id="jobTypeSelect"><option value="" data-i18n="t0598">Employment Type</option></select>
+          </div>
+        </div>
+      </div>
+
+      <div class="jobs-toolbar">
+        <div class="jt-label"><span data-i18n="t0599">Current Openings</span></div>
+        <div class="jt-count" id="jobsCount">Showing 1–2 of 2 positions</div>
+      </div>
+
+      <div class="jobs-grid" id="jobsGrid"></div>
+      <div class="jobs-empty" id="jobsEmpty" style="display:none;"><span data-i18n="t0600">No positions match your search right now — try clearing a filter, or check back soon as new roles open regularly.</span></div>
+    </div>
+
+    <!-- Job detail view -->
+    <div class="job-detail" id="jobDetailView">
+      <a href="#openings" class="job-back" id="jobBackLink">← <span data-i18n="t0601">Back to Current Openings</span></a>
+      <div class="job-detail-head">
+        <h1 id="jdTitle">Role Title</h1>
+        <a href="apply.html" id="jdApplyLink" class="btn btn-gold"><span data-i18n="t0602">Apply for This Role</span></a>
+      </div>
+      <div class="job-detail-grid">
+        <div>
+          <div class="jd-block">
+            <h2><span data-i18n="t0603">About This Role</span></h2>
+            <p id="jdAbout"></p>
+          </div>
+          <div class="jd-block">
+            <h2><span data-i18n="t0604">Responsibilities</span></h2>
+            <p id="jdResponsibilities"></p>
+          </div>
+          <div class="jd-block">
+            <h2><span data-i18n="t0605">Requirements</span></h2>
+            <p id="jdRequirements"></p>
+          </div>
+        </div>
+        <aside class="job-snapshot">
+          <h2><span data-i18n="t0606">Job Snapshot</span></h2>
+          <div class="js-row">
+            <div class="js-label"><span data-i18n="t0607">Location</span></div>
+            <div class="js-value" id="jdLocation"></div>
+          </div>
+          <div class="js-row">
+            <div class="js-label"><span data-i18n="t0608">Employment Type</span></div>
+            <div class="js-value" id="jdType"></div>
+          </div>
+          <div class="js-row">
+            <div class="js-label"><span data-i18n="t0609">Work Type</span></div>
+            <div class="js-value" id="jdWorkType"></div>
+          </div>
+          <div class="js-row">
+            <div class="js-label"><span data-i18n="t0610">Posted</span></div>
+            <div class="js-value" id="jdPosted"></div>
+          </div>
+          <div class="js-row">
+            <div class="js-label"><span data-i18n="t0611">Closing Date</span></div>
+            <div class="js-value" id="jdClosing"></div>
+          </div>
+          <p class="js-note"><span data-i18n="t0612">Ready to apply? Click 'Apply for This Role' above to continue your MENASCO application.</span></p>
+        </aside>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section class="on-paper">
+  <div class="wrap">
+    <div class="section-head">
+      <h2><span data-i18n="t0312">Why work at MENASCO</span></h2>
+      <p class="desc"><span data-i18n="t0313">Nearly two decades of MEP &amp; ELV excellence, and a team that keeps growing with every project.</span></p>
+    </div>
+    <div class="values-grid" style="background:var(--line-dark);">
+      <div class="value-card" style="background:var(--paper-0);border:1px solid var(--line-dark);" data-reveal>
+        <div class="vc-code" style="color:var(--gold-600);">01</div>
+        <h3 style="color:var(--navy-900);"><span data-i18n="t0314">Landmark Projects</span></h3>
+        <p style="color:var(--ink-700);"><span data-i18n="t0315">Work on some of the region's most ambitious developments, from super-tall towers to hyperscale data centers.</span></p>
+      </div>
+      <div class="value-card" style="background:var(--paper-0);border:1px solid var(--line-dark);" data-reveal>
+        <div class="vc-code" style="color:var(--gold-600);">02</div>
+        <h3 style="color:var(--navy-900);"><span data-i18n="t0316">Growth &amp; Training</span></h3>
+        <p style="color:var(--ink-700);"><span data-i18n="t0317">Structured career paths and on-the-job development across mechanical, electrical, plumbing and fire-life-safety disciplines.</span></p>
+      </div>
+      <div class="value-card" style="background:var(--paper-0);border:1px solid var(--line-dark);" data-reveal>
+        <div class="vc-code" style="color:var(--gold-600);">03</div>
+        <h3 style="color:var(--navy-900);"><span data-i18n="t0318">A Regional Team</span></h3>
+        <p style="color:var(--ink-700);"><span data-i18n="t0319">Offices in Dubai, Riyadh, Cairo and London give you the chance to move across markets and projects.</span></p>
+      </div>
+      <div class="value-card" style="background:var(--paper-0);border:1px solid var(--line-dark);" data-reveal>
+        <div class="vc-code" style="color:var(--gold-600);">04</div>
+        <h3 style="color:var(--navy-900);"><span data-i18n="t0320">Safety First</span></h3>
+        <p style="color:var(--ink-700);"><span data-i18n="t0321">ISO 9001 &amp; ISO 14001 certified, with a QHSE culture that puts people before deadlines.</span></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="on-dark blueprint">
+  <div class="wrap" style="text-align:center;">
+    <div class="pill"><span data-i18n="t0322">Join the team</span></div>
+    <h2 style="color:var(--paper-0);font-size:clamp(26px,3.4vw,40px);margin:0 auto 20px;max-width:20ch;"><span data-i18n="t0323">Apply in a few minutes</span></h2>
+    <p style="color:var(--steel-300);font-size:15px;line-height:1.85;max-width:52ch;margin:0 auto;">
+      <span data-i18n="t0324">Tell us about yourself, the role you're interested in and your experience. Our HR team reviews every application and will reach out if there's a fit for a current or upcoming opening.</span>
+    </p>
+    <div style="margin-top:34px;">
+      <a href="apply.html" class="btn btn-gold"><span data-i18n="t0325">Open Application Form ↗</span></a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap footer-grid">
+    <div>
+      <div class="logo"><img src="https://menascouae.com/wp-content/uploads/2025/11/Menasco-Logo-white.png" alt="MENASCO"></div>
+      <p><span data-i18n="t0100">Today, MENASCO continues to build the future on a foundation of innovation, integrity &amp; excellence. Because at MENASCO, where innovation meets reliability.</span></p>
+    </div>
+    <div>
+      <h4><span data-i18n="t0101">Navigate</span></h4>
+      <ul>
+        <li><a href="index.html"><span data-i18n="t0001">Home</span></a></li>
+        <li><a href="about.html"><span data-i18n="t0102">About us</span></a></li>
+        <li><a href="team.html"><span data-i18n="t0103">Our Team</span></a></li>
+        <li><a href="services.html"><span data-i18n="t0004">Services</span></a></li>
+        <li><a href="projects.html"><span data-i18n="t0005">Projects</span></a></li>
+        <li><a href="careers.html"><span data-i18n="t0006">Careers</span></a></li>        <li><a href="contact.html"><span data-i18n="t0104">Contact us</span></a></li>
+      </ul>
+    </div>
+    <div>
+      <h4><span data-i18n="t0105">Head Office</span></h4>
+      <ul>
+        <li><span data-i18n="t0106">MMC Building, Al Jaddaf, Dubai</span></li>
+        <li><a href="tel:+97142611164">+971 4 261 1164</a></li>
+        <li><a href="tel:+97142611167">+971 4 261 1167</a></li>
+        <li><a href="mailto:info@menascouae.com"><span data-i18n="t0107">info@menascouae.com</span></a></li>
+      </ul>
+    </div>
+    <div>
+      <h4><span data-i18n="t0108">Certifications</span></h4>
+      <ul>
+        <li><a href="certificates/MENASCO-ISO-9001.pdf" target="_blank" rel="noopener"><span data-i18n="t0073">ISO 9001:2015</span></a></li>
+        <li><a href="certificates/MENASCO-ISO-14001.pdf" target="_blank" rel="noopener"><span data-i18n="t0076">ISO 14001:2015</span></a></li>
+        <li><a href="certificates/MENASCO-QHSE-Policy-2026.pdf" target="_blank" rel="noopener"><span data-i18n="t0109">QHSE Policy 2026</span></a></li>
+        <li><a href="about.html#resources"><span data-i18n="t0110">Guidelines &amp; Sustainability</span></a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap footer-bottom">
+    <div><span data-i18n="t0111">© 2012 – 2026 MENASCO. All Rights Reserved.</span></div>
+    <a class="yearof-badge" href="https://uaeyearof.ae/en/2026" target="_blank" rel="noopener" aria-label="UAE Year of Family 2026">
+      <img src="https://api.uaeyearof.ae/uploads/logo_light_2026_41ab0be9f8.svg" alt="UAE Year of Family 2026">
+    </a>
+    <div class="social-row">
+      <a href="https://www.linkedin.com/company/menasco/" target="_blank" rel="noopener" aria-label="LinkedIn"><img src="images/linkedin-icon.png" alt="LinkedIn" class="social-icon"></a>
+      <a href="https://www.instagram.com/menasco_uae/" target="_blank" rel="noopener" aria-label="Instagram"><img src="images/instagram-icon.png" alt="Instagram" class="social-icon"></a>
+      <a href="https://x.com/menasco_uae" target="_blank" rel="noopener"><span data-i18n="t0114">X</span></a>
+    </div>
+  </div>
+</footer>
+
+<script src="js/i18n-data.js"></script>
+<script src="js/i18n.js"></script>
+<script src="js/main.js"></script>
+<script src="js/jobs-data.js"></script>
+<script src="js/careers.js"></script>
+</body>
+</html>

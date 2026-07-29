@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Apply — MENASCO</title>
+<meta name="description" content="Apply for a role at MENASCO — upload your resume and complete your application.">
+<link rel="icon" href="https://menascouae.com/wp-content/uploads/2025/10/Menasco-Favicon.png">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap bar">
+    <a href="index.html" class="logo"><img src="images/menasco-logo-header-white.png" alt="MENASCO"></a>
+    <nav>
+      <a href="index.html"><span data-i18n="t0001">Home</span></a>
+      <div class="nav-item">
+        <a href="about.html"><span data-i18n="t0002">About</span></a>
+        <div class="nav-dropdown">
+        <a href="about.html#qhse"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6l7-3z"/><path d="M9 12l2 2 4-4"/></svg><span data-i18n="t0702">QHSE</span></a>
+        <a href="csr.html#esg"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 4C10 4 4 10 4 18c0 .5.03 1 .08 1.5"/><path d="M20 4c0 10-6 16-14 16"/><path d="M9 11c3 0 5 2 5 5"/></svg><span data-i18n="t0705">ESG Reporting</span></a>
+        <a href="about.html#innovation"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6"/><path d="M10 21h4"/><path d="M12 3a6 6 0 0 0-3.5 10.9c.4.3.5.8.5 1.3V16h6v-.8c0-.5.1-1 .5-1.3A6 6 0 0 0 12 3z"/></svg><span data-i18n="t0706">Innovation & Technology</span></a>
+        </div>
+      </div>
+      <a href="team.html"><span data-i18n="t0003">Team</span></a>
+      <a href="services.html"><span data-i18n="t0004">Services</span></a>
+      <a href="projects.html"><span data-i18n="t0005">Projects</span></a>
+      <a href="careers.html" class="active"><span data-i18n="t0006">Careers</span></a>
+      <a href="contact.html"><span data-i18n="t0007">Contact</span></a>
+    </nav>
+    <button class="lang-toggle" data-lang-toggle type="button" aria-label="Switch language"><span data-lang-label>العربية</span></button>
+    <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">☰</button><a class="header-yearof-badge" href="https://uaeyearof.ae/en/2026" target="_blank" rel="noopener" aria-label="UAE Year of Family 2026"><img src="https://api.uaeyearof.ae/uploads/logo_light_2026_41ab0be9f8.svg" alt="UAE Year of Family 2026"></a>
+  </div>
+</header>
+
+<section class="hero page-hero apply-hero">
+  <div class="hero-bg" style="background-image:url('https://menascouae.com/wp-content/uploads/2025/12/Vela-Omniyat-scaled.png');"></div>
+  <div class="hero-scrim"></div>
+  <div class="wrap hero-inner">
+    <div class="eyebrow"><span data-i18n="t0006">Careers</span></div>
+    <h1>Apply</h1>
+    <a href="careers.html" id="applyBackLink" class="btn btn-outline-navy" style="background:var(--paper-0);margin-top:26px;">Back to Job Details</a>
+  </div>
+</section>
+
+<section id="apply-section">
+  <div class="wrap">
+    <div class="job-detail-grid">
+
+      <div class="apply-panel">
+
+        <!-- Step 1: resume upload -->
+        <div class="apply-step" id="applyStep1">
+          <div class="eyebrow" style="color:var(--gold-600);">Start Your Application</div>
+          <h2 class="apply-panel-title">Upload Your Resume</h2>
+          <p class="apply-panel-sub">We'll pre-fill the application form for you — all details remain editable before you submit.</p>
+
+          <div class="apply-notice">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="5" y="11" width="14" height="9" rx="1.5"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>
+            <span>Your resume is used solely to assist with this application and is handled in accordance with our privacy policy.</span>
+          </div>
+
+          <div class="field" style="margin-top:28px;">
+            <label>Resume or CV <span style="color:var(--gold-600);">*</span></label>
+            <p class="upload-hint">PDF, DOC, or DOCX up to 10 MB.</p>
+            <div class="upload-dropzone" id="uploadDropzone" tabindex="0" role="button" aria-label="Select a resume file">
+              <input type="file" id="resumeInput" accept=".pdf,.doc,.docx" hidden>
+              <div class="upload-dropzone-body" id="uploadDropzoneBody">
+                <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 16V4M12 4l-4 4M12 4l4 4"/><path d="M4 16v3a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3"/></svg>
+                <strong>Select a file</strong>
+                <span>Click or tap to browse from your device</span>
+              </div>
+            </div>
+            <p id="uploadError" class="upload-error" style="display:none;">Please choose a PDF, DOC or DOCX file under 10 MB.</p>
+          </div>
+
+          <button type="button" id="continueBtn" class="btn btn-gold" style="margin-top:30px;border:none;" disabled>Continue to Application</button>
+        </div>
+
+        <!-- Step 2: application form -->
+        <div class="apply-step" id="applyStep2" style="display:none;">
+          <div class="eyebrow" style="color:var(--gold-600);">Almost There</div>
+          <h2 class="apply-panel-title">Your Details</h2>
+          <p class="apply-panel-sub">Review and complete your information — everything here can still be edited before you submit.</p>
+
+          <div class="resume-chip" id="resumeChip">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/></svg>
+            <span id="resumeChipName">resume.pdf</span>
+            <button type="button" id="resumeChipRemove" aria-label="Remove file">✕</button>
+          </div>
+
+          <form id="applyForm">
+            <div class="form-grid" style="margin-top:22px;">
+              <div class="field">
+                <label for="applyName">Full name</label>
+                <input id="applyName" type="text" required>
+              </div>
+              <div class="field">
+                <label for="applyEmail">Email</label>
+                <input id="applyEmail" type="email" required>
+              </div>
+              <div class="field">
+                <label for="applyPhone">Phone</label>
+                <input id="applyPhone" type="tel" required>
+              </div>
+              <div class="field">
+                <label for="applyLinkedin">LinkedIn / portfolio (optional)</label>
+                <input id="applyLinkedin" type="url" placeholder="https://">
+              </div>
+              <div class="field full">
+                <label for="applyNotice">Current notice period</label>
+                <select id="applyNotice">
+                  <option>Immediately available</option>
+                  <option>Less than 2 weeks</option>
+                  <option>2–4 weeks</option>
+                  <option>1–3 months</option>
+                  <option>More than 3 months</option>
+                </select>
+              </div>
+              <div class="field full">
+                <label for="applyMessage">Cover note (optional)</label>
+                <textarea id="applyMessage" placeholder="Tell us why you're a good fit for this role"></textarea>
+              </div>
+            </div>
+
+            <label class="apply-consent">
+              <input type="checkbox" id="applyConsent" required>
+              <span>I consent to MENASCO storing and reviewing my application details for recruitment purposes.</span>
+            </label>
+
+            <div class="apply-step-actions">
+              <button type="button" id="backToStep1" class="btn btn-outline-navy">Back</button>
+              <button type="submit" class="btn btn-gold" style="border:none;">Submit Application</button>
+            </div>
+          </form>
+        </div>
+
+        <!-- Step 3: confirmation -->
+        <div class="apply-step apply-confirm" id="applyStep3" style="display:none;">
+          <div class="apply-confirm-icon">
+            <svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg>
+          </div>
+          <h2 class="apply-panel-title">Application Received</h2>
+          <p class="apply-panel-sub" id="confirmMessage">Thanks for applying — our HR team reviews every application and will reach out if there's a fit.</p>
+          <p style="margin-top:10px;font-size:13.5px;color:var(--ink-500);">This is a design preview, so the form isn't connected to a backend yet. Please email <a href="mailto:info@menascouae.com" style="border-bottom:1px solid var(--gold-500);">info@menascouae.com</a> directly for now.</p>
+          <a href="careers.html" class="btn btn-outline-navy" style="margin-top:26px;">Back to Current Openings</a>
+        </div>
+
+      </div>
+
+      <aside class="job-snapshot" id="applySummary">
+        <h2>Application Summary</h2>
+        <div class="js-row">
+          <div class="js-label">Role</div>
+          <div class="js-value" id="asRole">General Application</div>
+        </div>
+        <div class="js-row">
+          <div class="js-label">Location</div>
+          <div class="js-value" id="asLocation">—</div>
+        </div>
+        <div class="js-row">
+          <div class="js-label">Employment Type</div>
+          <div class="js-value" id="asType">—</div>
+        </div>
+        <div class="js-row">
+          <div class="js-label">Work Type</div>
+          <div class="js-value" id="asWorkType">—</div>
+        </div>
+        <div class="js-row">
+          <div class="js-label">Closing Date</div>
+          <div class="js-value" id="asClosing">—</div>
+        </div>
+        <p class="js-note">Review the role details before continuing your application.</p>
+      </aside>
+
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap footer-grid">
+    <div>
+      <div class="logo"><img src="https://menascouae.com/wp-content/uploads/2025/11/Menasco-Logo-white.png" alt="MENASCO"></div>
+      <p><span data-i18n="t0100">Today, MENASCO continues to build the future on a foundation of innovation, integrity &amp; excellence. Because at MENASCO, where innovation meets reliability.</span></p>
+    </div>
+    <div>
+      <h4><span data-i18n="t0101">Navigate</span></h4>
+      <ul>
+        <li><a href="index.html"><span data-i18n="t0001">Home</span></a></li>
+        <li><a href="about.html"><span data-i18n="t0102">About us</span></a></li>
+        <li><a href="team.html"><span data-i18n="t0103">Our Team</span></a></li>
+        <li><a href="services.html"><span data-i18n="t0004">Services</span></a></li>
+        <li><a href="projects.html"><span data-i18n="t0005">Projects</span></a></li>
+        <li><a href="careers.html"><span data-i18n="t0006">Careers</span></a></li>        <li><a href="contact.html"><span data-i18n="t0104">Contact us</span></a></li>
+      </ul>
+    </div>
+    <div>
+      <h4><span data-i18n="t0105">Head Office</span></h4>
+      <ul>
+        <li><span data-i18n="t0106">MMC Building, Al Jaddaf, Dubai</span></li>
+        <li><a href="tel:+97142611164">+971 4 261 1164</a></li>
+        <li><a href="tel:+97142611167">+971 4 261 1167</a></li>
+        <li><a href="mailto:info@menascouae.com"><span data-i18n="t0107">info@menascouae.com</span></a></li>
+      </ul>
+    </div>
+    <div>
+      <h4><span data-i18n="t0108">Certifications</span></h4>
+      <ul>
+        <li><a href="certificates/MENASCO-ISO-9001.pdf" target="_blank" rel="noopener"><span data-i18n="t0073">ISO 9001:2015</span></a></li>
+        <li><a href="certificates/MENASCO-ISO-14001.pdf" target="_blank" rel="noopener"><span data-i18n="t0076">ISO 14001:2015</span></a></li>
+        <li><a href="certificates/MENASCO-QHSE-Policy-2026.pdf" target="_blank" rel="noopener"><span data-i18n="t0109">QHSE Policy 2026</span></a></li>
+        <li><a href="about.html#resources"><span data-i18n="t0110">Guidelines &amp; Sustainability</span></a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap footer-bottom">
+    <div><span data-i18n="t0111">© 2012 – 2026 MENASCO. All Rights Reserved.</span></div>
+    <a class="yearof-badge" href="https://uaeyearof.ae/en/2026" target="_blank" rel="noopener" aria-label="UAE Year of Family 2026">
+      <img src="https://api.uaeyearof.ae/uploads/logo_light_2026_41ab0be9f8.svg" alt="UAE Year of Family 2026">
+    </a>
+    <div class="social-row">
+      <a href="https://www.linkedin.com/company/menasco/" target="_blank" rel="noopener" aria-label="LinkedIn"><img src="images/linkedin-icon.png" alt="LinkedIn" class="social-icon"></a>
+      <a href="https://www.instagram.com/menasco_uae/" target="_blank" rel="noopener" aria-label="Instagram"><img src="images/instagram-icon.png" alt="Instagram" class="social-icon"></a>
+      <a href="https://x.com/menasco_uae" target="_blank" rel="noopener"><span data-i18n="t0114">X</span></a>
+    </div>
+  </div>
+</footer>
+
+<script src="js/i18n-data.js"></script>
+<script src="js/i18n.js"></script>
+<script src="js/main.js"></script>
+<script src="js/jobs-data.js"></script>
+<script src="js/apply.js"></script>
+</body>
+</html>
