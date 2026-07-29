@@ -421,8 +421,8 @@ const MENASCO_I18N = {
   "ar": "من نحن"
  },
  "t0103": {
-  "en": "Our Team",
-  "ar": "فريقنا"
+  "en": "Leadership Team",
+  "ar": "فريق القيادة"
  },
  "t0104": {
   "en": "Contact us",

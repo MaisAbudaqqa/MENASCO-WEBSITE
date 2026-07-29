@@ -857,3 +857,50 @@ html[dir="rtl"] .region-tab:hover{border-right-color:var(--gold-500);}
   html[dir="rtl"] .region-tab{border-right:1px solid var(--line-dark);}
   html[dir="rtl"] .region-tab.is-active{border-right-color:var(--gold-500);}
 }
+
+/* Leadership Team page (leadership-team.html) */
+.exec-feature{display:grid;grid-template-columns:340px 1fr;gap:56px;align-items:start;}
+.exec-feature img{width:100%;aspect-ratio:3/4;object-fit:cover;border:1px solid var(--line);}
+.exec-feature .name{font-family:var(--font-display);font-size:clamp(28px,3.4vw,42px);color:var(--paper-0);margin-top:24px;}
+.exec-feature .role{font-family:var(--font-mono);font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--gold-300);margin-top:6px;}
+.exec-feature blockquote{font-family:var(--font-display);font-size:clamp(18px,1.7vw,24px);color:var(--gold-300);text-transform:none;font-weight:600;line-height:1.4;border-left:2px solid var(--gold-500);padding-left:20px;margin:26px 0;}
+.exec-feature p{color:var(--steel-300);font-size:15px;line-height:1.85;}
+.exec-feature p + p{margin-top:14px;}
+
+.team-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line-dark);border:1px solid var(--line-dark);}
+.team-grid.cols-3{grid-template-columns:repeat(3,1fr);}
+.team-tile{background:var(--paper-0);padding:0;position:relative;}
+.team-tile .photo{aspect-ratio:1/1;overflow:hidden;background:var(--paper-100);}
+.team-tile .photo img{width:100%;height:100%;object-fit:cover;filter:grayscale(.15);transition:transform .5s ease,filter .3s ease;}
+.team-tile:hover .photo img{transform:scale(1.04);filter:grayscale(0);}
+.team-tile .info{padding:20px 22px 24px;}
+.team-tile .info .name{font-family:var(--font-display);font-size:19px;color:var(--navy-900);}
+.team-tile .info .role{font-family:var(--font-mono);font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--gold-600);margin-top:6px;}
+.li-btn{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;margin-top:14px;border:1px solid var(--gold-500);color:var(--gold-600);transition:background .2s,color .2s;}
+.li-btn:hover{background:var(--gold-500);color:var(--paper-0);}
+.li-btn svg{width:15px;height:15px;fill:currentColor;}
+.on-dark .li-btn{border-color:var(--gold-300);color:var(--gold-300);}
+.on-dark .li-btn:hover{background:var(--gold-300);color:var(--navy-950);}
+.exec-feature .li-btn{border-color:var(--gold-300);color:var(--gold-300);margin-top:18px;}
+.exec-feature .li-btn:hover{background:var(--gold-300);color:var(--navy-950);}
+.info-row{display:flex;align-items:center;gap:12px;flex-wrap:wrap;}
+.team-tile button.more{
+  margin-top:14px;font-family:var(--font-mono);font-size:11px;letter-spacing:.06em;text-transform:uppercase;
+  background:none;border:none;padding:0;color:var(--navy-700);border-bottom:1px solid var(--gold-500);
+}
+@media (max-width:980px){.team-grid{grid-template-columns:repeat(3,1fr);}.team-grid.cols-3{grid-template-columns:repeat(3,1fr);}}
+@media (max-width:700px){.team-grid{grid-template-columns:repeat(2,1fr);}.team-grid.cols-3{grid-template-columns:repeat(2,1fr);}.exec-feature{grid-template-columns:1fr;}.exec-feature img{max-width:260px;}}
+
+/* Bio modal */
+.bio-modal{position:fixed;inset:0;z-index:200;display:none;align-items:center;justify-content:center;padding:24px;}
+.bio-modal.open{display:flex;}
+.bio-modal .backdrop{position:absolute;inset:0;background:rgba(8,20,34,.82);}
+.bio-modal .panel{
+  position:relative;background:var(--paper-0);max-width:680px;width:100%;max-height:82vh;overflow-y:auto;
+  padding:40px;border-top:3px solid var(--gold-500);
+}
+.bio-modal .panel .name{font-family:var(--font-display);font-size:28px;color:var(--navy-900);}
+.bio-modal .panel .role{font-family:var(--font-mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--gold-600);margin-top:6px;margin-bottom:20px;}
+.bio-modal .panel p{color:var(--ink-700);font-size:14.5px;line-height:1.85;}
+.bio-modal .panel p + p{margin-top:14px;}
+.bio-modal .close-btn{position:absolute;top:18px;right:18px;background:none;border:1px solid var(--line-dark);width:34px;height:34px;font-size:16px;}
