@@ -127,6 +127,7 @@ button{font-family:inherit;cursor:pointer;}
 }
 .site-header nav{display:flex;align-items:center;gap:36px;}
 .site-header nav a{
+  display:inline-flex;align-items:center;gap:5px;line-height:1;
   font-family:var(--font-mono);
   font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;
   color:var(--paper-100);
@@ -134,9 +135,11 @@ button{font-family:inherit;cursor:pointer;}
   transition:color .2s, border-color .2s;
 }
 .site-header nav a:hover,.site-header nav a.active{color:var(--gold-300);border-color:var(--gold-500);}
+.nav-caret{width:10px;height:10px;stroke:currentColor;flex:0 0 auto;transition:transform .18s ease;}
+.nav-item:hover .nav-caret,.nav-item:focus-within .nav-caret{transform:rotate(180deg);}
 
-/* ---------------------------- Nav dropdown (About) ---------------------------- */
-.nav-item{position:relative;}
+/* ---------------------------- Nav dropdown (About / Services) ---------------------------- */
+.nav-item{position:relative;display:flex;align-items:center;}
 .nav-dropdown{
   position:absolute;top:100%;left:0;z-index:20;min-width:200px;
   background:var(--navy-950);border:1px solid var(--line);border-radius:var(--radius);
