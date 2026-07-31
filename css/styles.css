@@ -440,6 +440,32 @@ section{padding:104px 0;}
   color:var(--gold-300);border:1px solid var(--gold-500);border-radius:20px;padding:8px 16px;
 }
 
+/* ---------------------------- Page intros (ESG / QHSE / Innovation) ---------------------------- */
+.intro-accent-line{width:56px;height:3px;background:var(--gold-500);margin-bottom:22px;}
+.intro-heading{font-size:clamp(28px,3.4vw,44px);line-height:1.1;max-width:20ch;margin:0 0 18px;}
+.intro-desc{font-size:16px;line-height:1.75;max-width:64ch;color:var(--ink-700);}
+
+.esg-intro{position:relative;overflow:hidden;}
+.esg-intro .wrap{position:relative;z-index:1;}
+.esg-shape{position:absolute;border-radius:50%;filter:blur(70px);pointer-events:none;z-index:0;}
+.esg-shape-a{width:420px;height:420px;top:-160px;right:-120px;background:radial-gradient(circle,rgba(201,162,39,.16),transparent 70%);}
+.esg-shape-b{width:320px;height:320px;bottom:-140px;right:22%;background:radial-gradient(circle,rgba(61,100,136,.14),transparent 70%);}
+
+.qhse-intro-grid{display:grid;grid-template-columns:1.3fr .9fr;gap:56px;align-items:center;}
+@media (max-width:860px){.qhse-intro-grid{grid-template-columns:1fr;}}
+.qhse-intro-visual{
+  background:var(--navy-950);padding:64px 40px;display:flex;align-items:center;justify-content:center;
+  min-height:280px;
+}
+.qhse-intro-visual svg{width:96px;height:96px;stroke:var(--gold-500);fill:none;stroke-width:1.2;}
+
+.innov-intro{position:relative;overflow:hidden;}
+.innov-intro .wrap{position:relative;z-index:1;}
+.innov-lines{position:absolute;top:0;right:0;height:100%;width:46%;opacity:.35;pointer-events:none;z-index:0;}
+@media (max-width:760px){.innov-lines{display:none;}}
+.innov-lines .flow{stroke-dasharray:8 10;animation:mapDashFlow 3.5s linear infinite;}
+.innov-lines .node{animation:mapPinPulse 2.6s ease-in-out infinite;}
+
 /* ---------------------------- Locations ---------------------------- */
 .locations-wrap{display:grid;grid-template-columns:.85fr 1.3fr;gap:56px;align-items:center;}
 .map-frame{
