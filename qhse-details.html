@@ -19,20 +19,36 @@
     --qhse-line:#e6e6e8;
   }
 
-  .qhse-hero{background:#fff;padding:88px 0 70px;}
-  .qhse-hero .wrap{max-width:1280px;margin:0 auto;padding:0 32px;display:grid;grid-template-columns:1.05fr 1fr;gap:40px;align-items:start;}
+  .qhse-hero{background:#fff;padding:88px 0 70px;position:relative;overflow:hidden;}
+  .qhse-hero::before{
+    content:"";position:absolute;top:-10px;right:-10px;width:260px;height:260px;
+    background-image:radial-gradient(rgba(15,28,48,.09) 1.5px,transparent 1.5px);
+    background-size:18px 18px;
+    -webkit-mask-image:radial-gradient(circle at top right,rgba(0,0,0,.9),transparent 70%);
+            mask-image:radial-gradient(circle at top right,rgba(0,0,0,.9),transparent 70%);
+    pointer-events:none;
+  }
+  .qhse-hero::after{
+    content:"";position:absolute;bottom:-30px;left:-30px;width:200px;height:200px;
+    background-image:radial-gradient(rgba(15,28,48,.06) 1.5px,transparent 1.5px);
+    background-size:18px 18px;
+    -webkit-mask-image:radial-gradient(circle at bottom left,rgba(0,0,0,.9),transparent 70%);
+            mask-image:radial-gradient(circle at bottom left,rgba(0,0,0,.9),transparent 70%);
+    pointer-events:none;
+  }
+  .qhse-hero .wrap{max-width:1280px;margin:0 auto;padding:0 32px;display:grid;grid-template-columns:1.05fr 1fr;gap:40px;align-items:start;position:relative;}
   .qhse-eyebrow{display:flex;align-items:center;gap:10px;color:var(--qhse-gold);font-size:13px;letter-spacing:.16em;text-transform:uppercase;font-weight:700;margin-bottom:22px;}
   .qhse-eyebrow .line{width:26px;height:2px;background:var(--qhse-gold);}
   .qhse-hero h1{font-family:'Oswald',sans-serif;font-weight:700;text-transform:uppercase;font-size:44px;line-height:1.12;color:var(--qhse-navy);letter-spacing:.005em;margin:0 0 22px;}
   .qhse-hero p{color:var(--qhse-ink-600);font-size:16px;line-height:1.75;max-width:46ch;margin:0;}
 
-  .qhse-pillars{display:grid;grid-template-columns:repeat(4,1fr);gap:26px;padding-top:6px;}
-  .qhse-pillar .ic{width:54px;height:54px;color:var(--qhse-navy);margin-bottom:18px;}
+  .qhse-pillars{display:grid;grid-template-columns:repeat(4,1fr);gap:30px 22px;padding-top:64px;}
+  .qhse-pillar .ic{width:66px;height:66px;color:var(--qhse-navy);margin-bottom:20px;}
   .qhse-pillar .ic svg{width:100%;height:100%;}
   .qhse-pillar .ic .accent{stroke:var(--qhse-gold);}
-  .qhse-pillar h3{font-family:'Oswald',sans-serif;font-weight:700;text-transform:uppercase;font-size:15.5px;letter-spacing:.01em;color:var(--qhse-navy);margin:0 0 12px;line-height:1.3;}
+  .qhse-pillar h3{font-family:'Oswald',sans-serif;font-weight:700;text-transform:uppercase;font-size:16.5px;letter-spacing:.01em;color:var(--qhse-navy);margin:0 0 12px;line-height:1.3;}
   .qhse-pillar .rule{width:26px;height:2px;background:var(--qhse-gold);margin-bottom:14px;}
-  .qhse-pillar p{font-size:13.5px;color:var(--qhse-ink-600);line-height:1.6;margin:0;}
+  .qhse-pillar p{font-size:14px;color:var(--qhse-ink-600);line-height:1.6;margin:0;}
 
   .qhse-commitments{background:var(--qhse-paper-50);padding:70px 0 84px;position:relative;}
   .qhse-commitments::before{
@@ -103,7 +119,6 @@
 <section class="qhse-hero" data-reveal>
   <div class="wrap">
     <div>
-      <a href="about.html#qhse" class="btn btn-outline-navy" style="margin-bottom:28px;">← Back to About</a>
       <div class="qhse-eyebrow"><span class="line"></span> QHSE</div>
       <h1>Building safe projects, delivering quality every time.</h1>
       <p>At MENASCO, Quality, Health, Safety and Environment are at the core of everything we do. Our integrated management systems ensure zero harm, operational excellence and sustainable project delivery.</p>
