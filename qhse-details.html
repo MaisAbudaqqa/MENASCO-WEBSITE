@@ -7,6 +7,64 @@
 <meta name="description" content="MENASCO's Quality, Health, Safety & Environment commitment — an integrated QHSE system certified to ISO 9001, ISO 14001:2015, and ISO 45001:2018.">
 <link rel="icon" href="https://menascouae.com/wp-content/uploads/2025/10/Menasco-Favicon.png">
 <link rel="stylesheet" href="css/styles.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --qhse-navy:#0f1c30;
+    --qhse-gold:#e8a53d;
+    --qhse-ink-600:#4b5563;
+    --qhse-paper-50:#f4f4f5;
+    --qhse-line:#e6e6e8;
+  }
+
+  .qhse-hero{background:#fff;padding:88px 0 70px;}
+  .qhse-hero .wrap{max-width:1280px;margin:0 auto;padding:0 32px;display:grid;grid-template-columns:1.05fr 1fr;gap:40px;align-items:start;}
+  .qhse-eyebrow{display:flex;align-items:center;gap:10px;color:var(--qhse-gold);font-size:13px;letter-spacing:.16em;text-transform:uppercase;font-weight:700;margin-bottom:22px;}
+  .qhse-eyebrow .line{width:26px;height:2px;background:var(--qhse-gold);}
+  .qhse-hero h1{font-family:'Oswald',sans-serif;font-weight:700;text-transform:uppercase;font-size:44px;line-height:1.12;color:var(--qhse-navy);letter-spacing:.005em;margin:0 0 22px;}
+  .qhse-hero p{color:var(--qhse-ink-600);font-size:16px;line-height:1.75;max-width:46ch;margin:0;}
+
+  .qhse-pillars{display:grid;grid-template-columns:repeat(4,1fr);gap:26px;padding-top:6px;}
+  .qhse-pillar .ic{width:54px;height:54px;color:var(--qhse-navy);margin-bottom:18px;}
+  .qhse-pillar .ic svg{width:100%;height:100%;}
+  .qhse-pillar .ic .accent{stroke:var(--qhse-gold);}
+  .qhse-pillar h3{font-family:'Oswald',sans-serif;font-weight:700;text-transform:uppercase;font-size:15.5px;letter-spacing:.01em;color:var(--qhse-navy);margin:0 0 12px;line-height:1.3;}
+  .qhse-pillar .rule{width:26px;height:2px;background:var(--qhse-gold);margin-bottom:14px;}
+  .qhse-pillar p{font-size:13.5px;color:var(--qhse-ink-600);line-height:1.6;margin:0;}
+
+  .qhse-commitments{background:var(--qhse-paper-50);padding:70px 0 84px;position:relative;}
+  .qhse-commitments::before{
+    content:"";position:absolute;top:0;right:0;width:220px;height:220px;
+    background-image:radial-gradient(rgba(15,28,48,.08) 1px,transparent 1px);
+    background-size:16px 16px;
+  }
+  .qhse-commitments .wrap{max-width:1280px;margin:0 auto;padding:0 32px;position:relative;}
+  .qhse-commit-head{text-align:center;margin:0 auto 46px;}
+  .qhse-commit-head .kicker{color:var(--qhse-gold);font-size:13px;letter-spacing:.18em;text-transform:uppercase;font-weight:700;margin-bottom:12px;}
+  .qhse-commit-head h2{font-family:'Oswald',sans-serif;font-weight:700;text-transform:uppercase;font-size:30px;color:var(--qhse-navy);margin:0 0 16px;}
+  .qhse-commit-rule{width:56px;height:3px;background:var(--qhse-gold);margin:0 auto;border-radius:2px;}
+
+  .qhse-commit-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;}
+  .qhse-commit-card{background:#fff;border:1px solid var(--qhse-line);border-radius:8px;padding:36px 26px;text-align:center;}
+  .qhse-commit-card .badge{width:78px;height:78px;border-radius:50%;background:var(--qhse-navy);display:flex;align-items:center;justify-content:center;margin:0 auto 20px;}
+  .qhse-commit-card .badge svg{width:34px;height:34px;stroke:var(--qhse-gold);}
+  .qhse-commit-card h3{font-family:'Oswald',sans-serif;font-weight:700;text-transform:uppercase;font-size:16px;letter-spacing:.02em;color:var(--qhse-navy);margin:0 0 12px;}
+  .qhse-commit-card .rule{width:26px;height:2px;background:var(--qhse-gold);margin:0 auto 14px;}
+  .qhse-commit-card p{font-size:13.5px;color:var(--qhse-ink-600);line-height:1.65;margin:0;}
+
+  @media (max-width:1000px){
+    .qhse-hero .wrap{grid-template-columns:1fr;}
+    .qhse-pillars{grid-template-columns:repeat(2,1fr);}
+    .qhse-commit-grid{grid-template-columns:repeat(2,1fr);}
+  }
+  @media (max-width:560px){
+    .qhse-pillars{grid-template-columns:1fr;}
+    .qhse-commit-grid{grid-template-columns:1fr;}
+    .qhse-hero h1{font-size:32px;}
+  }
+</style>
 </head>
 <body>
 
@@ -42,18 +100,77 @@
   </div>
 </header>
 
-<section class="on-paper" data-reveal>
-  <div class="wrap qhse-intro-grid">
+<section class="qhse-hero" data-reveal>
+  <div class="wrap">
     <div>
-      <a href="about.html#qhse" class="btn btn-outline-navy" style="margin-bottom:32px;">← Back to About</a>
-      <div class="intro-accent-line"></div>
-      <div class="eyebrow" style="color:var(--gold-600);margin-bottom:14px;">Quality, Health, Safety &amp; Environment</div>
-      <h1 class="intro-heading" style="color:var(--navy-900);">Built on certified quality, health &amp; safety standards.</h1>
-      <p class="intro-desc">MENASCO delivers electro-mechanical and MEP contracting services across the UAE, governed by an integrated QHSE system certified to ISO 9001, ISO 14001:2015, and ISO 45001:2018.</p>
+      <a href="about.html#qhse" class="btn btn-outline-navy" style="margin-bottom:28px;">← Back to About</a>
+      <div class="qhse-eyebrow"><span class="line"></span> QHSE</div>
+      <h1>Building safe projects, delivering quality every time.</h1>
+      <p>At MENASCO, Quality, Health, Safety and Environment are at the core of everything we do. Our integrated management systems ensure zero harm, operational excellence and sustainable project delivery.</p>
     </div>
-    <div class="qhse-intro-visual ticks">
-      <span class="tick-br"></span><span class="tick-bl"></span>
-      <svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6l7-3z"/><path d="M9 12l2 2 4-4"/></svg>
+
+    <div class="qhse-pillars">
+      <div class="qhse-pillar">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6l7-3z"/><path class="accent" d="M9 12l2 2 4-4"/></svg></div>
+        <h3>Zero Harm</h3>
+        <div class="rule"></div>
+        <p>Our goal is Zero Harm</p>
+      </div>
+      <div class="qhse-pillar">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle class="accent" cx="12" cy="8" r="5"/><path d="M8.5 12.5 7 21l5-2.5 5 2.5-1.5-8.5"/></svg></div>
+        <h3>Certified Systems</h3>
+        <div class="rule"></div>
+        <p>Integrated and internationally recognized</p>
+      </div>
+      <div class="qhse-pillar">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 2 20h20L12 3Z"/><path class="accent" d="M12 10v4M12 17.2v.1"/></svg></div>
+        <h3>Risk Based Thinking</h3>
+        <div class="rule"></div>
+        <p>Identify, assess and manage risks proactively</p>
+      </div>
+      <div class="qhse-pillar">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path class="accent" d="m3 17 6-6 4 4 8-8"/><path class="accent" d="M15 6h6v6"/><path d="M4 21h2v-6H4v6ZM10 21h2v-9h-2v9ZM16 21h2v-7h-2v7Z"/></svg></div>
+        <h3>Continuous Improvement</h3>
+        <div class="rule"></div>
+        <p>Always improving our processes, people and systems</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="qhse-commitments">
+  <div class="wrap">
+    <div class="qhse-commit-head">
+      <div class="kicker">Our Core Commitments</div>
+      <h2>Safety. Quality. Environment. Leadership.</h2>
+      <div class="qhse-commit-rule"></div>
+    </div>
+
+    <div class="qhse-commit-grid">
+      <div class="qhse-commit-card">
+        <div class="badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6l7-3z"/><path d="M9 12l2 2 4-4"/></svg></div>
+        <h3>Safety</h3>
+        <div class="rule"></div>
+        <p>Protecting our people through proactive risk management, training and a strong safety culture.</p>
+      </div>
+      <div class="qhse-commit-card">
+        <div class="badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="5"/><path d="M8.5 12.5 7 21l5-2.5 5 2.5-1.5-8.5"/></svg></div>
+        <h3>Quality</h3>
+        <div class="rule"></div>
+        <p>Delivering excellence through robust processes, skilled teams and continuous improvement across all projects.</p>
+      </div>
+      <div class="qhse-commit-card">
+        <div class="badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3c4 3 7 6.5 7 11a7 7 0 0 1-14 0c0-4.5 3-8 7-11Z"/><path d="M12 21v-6M12 15c-2.5-1-4-3-4-5.5"/></svg></div>
+        <h3>Environment</h3>
+        <div class="rule"></div>
+        <p>Minimizing our environmental impact through responsible resource management and sustainable practices.</p>
+      </div>
+      <div class="qhse-commit-card">
+        <div class="badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="3"/><path d="M6 20c.5-3.5 3-5.5 6-5.5s5.5 2 6 5.5"/></svg></div>
+        <h3>Leadership</h3>
+        <div class="rule"></div>
+        <p>Leading by example with strong governance, open communication and accountability at every level.</p>
+      </div>
     </div>
   </div>
 </section>
